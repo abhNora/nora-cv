@@ -1,0 +1,59 @@
+
+\documentclass[letterpaper,11pt]{article}
+
+% Choose bibliography style for formatting list of publications
+\usepackage[style=ieee,url=false,doi=false,maxbibnames=99,sorting=ydnt,dashed=false]{biblatex}
+\bibliography{papers}
+
+% Choose theme, e.g. black, RedViolet, ForestGreen, MidnightBlue
+\def\theme{MidnightBlue}
+
+% More predefined colors can be found in 
+% https://en.wikibooks.org/wiki/LaTeX/Colors
+% Example photograph taken from Wikimedia Commons
+% https://commons.wikimedia.org/wiki/File:Kiara_Krit_passport.jpg
+
+\usepackage{simplecv}
+
+\boldname{Surname}{Name}{N.}
+
+\begin{document}
+
+% Heading
+\headinginline{Nora Amama Ben Hassun}{
++34 602881489\\
+\email{nora.amama@upc.edu} \\
+\linkedin{nora-amama-ben-hassun-4a8083200} \\
+}
+
+% \headingphoto{Name Surname}{
+%     Website: \website{example.com} \\ 
+%     Email: \email{example@example.edu} \\
+%     LinkedIn: \linkedin{name-surname} \\
+%     GitHub: \github{example}
+% }{photo.jpg}
+
+% One Page
+\import{sections/}{education.tex}
+\import{sections/}{experience.tex}
+
+%\pagebreak
+
+% Two Page
+\sidebyside
+    {\import{sections/}{skills.tex}}
+    {\import{sections/}{languages.tex}}
+    
+% One Page
+\import{sections/}{publications.tex}
+\import{sections/}{researchstays.tex}
+\import{sections/}{professionaldevelopment.tex}
+\import{sections/}{personalprojects.tex}
+\import{sections/}{conferences.tex}
+\import{sections/}{awards.tex}
+\import{sections/}{participationresearchevents.tex}
+\import{sections/}{researchprojects.tex}
+\import{sections/}{professionalsocietyinvolvement.tex}
+
+
+\end{document}
